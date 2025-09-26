@@ -1,0 +1,45 @@
+FITLOG APP - QUICK COLOR REFERENCE
+=====================================
+
+PRIMARY COLORS:
+- Main Brand Red: #C75A5A
+- Dark Red: #B84C4C  
+- Light Red: #D75B5B
+
+BACKGROUNDS:
+- Dark App Background: #171616
+- White Content: #FFFFFFFF
+- Light Gray: #E0E0E0
+- Very Light Gray: #EFEFEF
+
+TEXT COLORS:
+- Black (Primary): #FF000000
+- White (On Dark): #FFFFFFFF
+- Light Cream: #F6F3F3
+- Dark Gray: #222222
+- Medium Gray: #444444
+- Light Gray: #555555
+- Lighter Gray: #666666
+- Lightest Gray: #777777
+- Muted Gray: #999999
+
+BUTTONS:
+- Primary Button: #C75A5A (background) + #FFFFFFFF (text)
+- Button Text White: #FFFFFFFF
+- Button Text Black: #FF000000
+
+CARDS:
+- White Card: #FFFFFFFF
+- Light Gray Card: #E0E0E0
+
+DIALOGS:
+- Dialog Background: #FFFFFFFF
+- Dialog Border: #E0E0E0
+
+USAGE EXAMPLES:
+===============
+Header: android:background="#C75A5A" + android:textColor="@android:color/white"
+Content: android:background="@android:color/white" + android:textColor="@android:color/black"
+Button: android:backgroundTint="#C75A5A" + android:textColor="@android:color/white"
+Card: app:cardBackgroundColor="#C75A5A" or "#FFFFFFFF"
+Text: android:textColor="#666666" (for secondary text)

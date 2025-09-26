@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========================================== -->
+    <!-- FITLOG APP COLOR PALETTE -->
+    <!-- ========================================== -->
+    
+    <!-- PRIMARY BRAND COLORS -->
+    <color name="primary_red">#C75A5A</color>
+    <color name="primary_red_dark">#B84C4C</color>
+    <color name="primary_red_light">#D75B5B</color>
+    
+    <!-- BACKGROUND COLORS -->
+    <color name="background_dark">#171616</color>
+    <color name="background_white">#FFFFFFFF</color>
+    <color name="background_light_gray">#E0E0E0</color>
+    <color name="background_very_light_gray">#EFEFEF</color>
+    
+    <!-- TEXT COLORS -->
+    <color name="text_black">#FF000000</color>
+    <color name="text_gray_dark">#222222</color>
+    <color name="text_gray_medium">#444444</color>
+    <color name="text_gray_light">#555555</color>
+    <color name="text_gray_lighter">#666666</color>
+    <color name="text_gray_lightest">#777777</color>
+    <color name="text_gray_muted">#999999</color>
+    <color name="text_white">#FFFFFFFF</color>
+    <color name="text_light_cream">#F6F3F3</color>
+    
+    <!-- ACCENT COLORS -->
+    <!-- Note: accent_red is same as primary_red, using primary_red for consistency -->
+    
+    <!-- DIVIDER AND BORDER COLORS -->
+    <color name="divider_light">#E0E0E0</color>
+    
+    <!-- PROGRESS BAR COLORS -->
+    <color name="progress_background">#B84C4C</color>
+    
+    <!-- BUTTON COLORS -->
+    <color name="button_primary">#C75A5A</color>
+    <!-- Note: button_text_white uses text_white, button_text_black uses text_black -->
+    
+    <!-- CARD COLORS -->
+    <!-- Note: card_background_white uses background_white, card_background_light uses background_light_gray -->
+    
+    <!-- DIALOG COLORS -->
+    <!-- Note: dialog_background uses background_white, dialog_border uses divider_light -->
+    
+    <!-- SYSTEM COLORS (Android Defaults) -->
+    <color name="system_white">@android:color/white</color>
+    <color name="system_black">@android:color/black</color>
+    
+    <!-- CARD COLORS -->
+    <color name="card_black">#FF000000</color>
+    
+    <!-- LEGACY COLORS (for backward compatibility) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
